@@ -1,0 +1,61 @@
+Date,Region,Product_Category,Product_Name,Units_Sold,Unit_Price,Revenue,Cost,Profit,Customer_Age,Customer_Rating,Discount_Pct,Is_Online
+2023-01-05,North,Electronics,Laptop Pro X,45,1299.99,58499.55,38000,20499.55,34,4.7,5,True
+2023-01-08,South,Clothing,Winter Jacket,120,89.99,10798.80,4500,6298.80,28,4.2,10,False
+2023-01-12,East,Electronics,Wireless Earbuds,200,49.99,9998.00,3500,6498.00,24,4.5,0,True
+2023-01-15,West,Home & Garden,Smart Thermostat,67,199.99,13399.33,7500,5899.33,42,4.8,5,True
+2023-01-20,North,Food & Beverage,Premium Coffee Set,310,32.99,10226.90,4000,6226.90,36,4.3,15,False
+2023-02-02,South,Electronics,4K Monitor,38,449.99,17099.62,11000,6099.62,29,4.6,8,True
+2023-02-07,East,Clothing,Athletic Wear Set,189,65.99,12472.11,5000,7472.11,26,4.1,12,False
+2023-02-14,West,Electronics,Smart Watch,155,299.99,46498.45,22000,24498.45,31,4.8,5,True
+2023-02-18,North,Home & Garden,Robot Vacuum,72,349.99,25199.28,14000,11199.28,45,4.5,10,True
+2023-02-25,South,Food & Beverage,Protein Powder Box,245,44.99,11022.55,5000,6022.55,30,4.0,8,False
+2023-03-03,East,Electronics,Laptop Pro X,52,1299.99,67599.48,44000,23599.48,33,4.7,5,True
+2023-03-09,West,Clothing,Summer Dress,144,39.99,5758.56,2000,3758.56,27,4.3,20,False
+2023-03-15,North,Electronics,Gaming Console,88,499.99,43999.12,30000,13999.12,22,4.9,0,True
+2023-03-22,South,Home & Garden,Air Purifier,61,279.99,17079.39,9500,7579.39,50,4.6,5,True
+2023-03-28,East,Food & Beverage,Organic Tea Set,198,24.99,4948.02,1800,3148.02,38,4.2,10,False
+2023-04-04,West,Electronics,Wireless Earbuds,220,49.99,10997.80,3800,7197.80,25,4.5,0,True
+2023-04-11,North,Clothing,Formal Suit,78,189.99,14819.22,8000,6819.22,40,4.4,8,False
+2023-04-17,South,Electronics,Smart Watch,170,299.99,50998.30,24000,26998.30,32,4.8,3,True
+2023-04-23,East,Home & Garden,Smart Thermostat,83,199.99,16599.17,9200,7399.17,44,4.7,5,True
+2023-04-29,West,Food & Beverage,Premium Coffee Set,280,32.99,9237.20,3600,5637.20,35,4.3,12,False
+2023-05-05,North,Electronics,4K Monitor,44,449.99,19799.56,12800,6999.56,37,4.6,5,True
+2023-05-12,South,Clothing,Athletic Wear Set,205,65.99,13527.95,5400,8127.95,28,4.2,10,False
+2023-05-18,East,Electronics,Gaming Console,95,499.99,47499.05,32000,15499.05,23,4.9,0,True
+2023-05-24,West,Home & Garden,Robot Vacuum,80,349.99,27999.20,15500,12499.20,47,4.5,8,True
+2023-05-30,North,Food & Beverage,Protein Powder Box,260,44.99,11697.40,5300,6397.40,31,4.1,5,False
+2023-06-06,South,Electronics,Laptop Pro X,60,1299.99,77999.40,50000,27999.40,34,4.7,5,True
+2023-06-12,East,Clothing,Winter Jacket,95,89.99,8549.05,3600,4949.05,29,4.3,15,False
+2023-06-18,West,Electronics,Wireless Earbuds,240,49.99,11997.60,4100,7897.60,26,4.5,0,True
+2023-06-24,North,Home & Garden,Air Purifier,70,279.99,19599.30,11000,8599.30,51,4.6,5,True
+2023-06-30,South,Food & Beverage,Organic Tea Set,220,24.99,5497.80,2000,3497.80,39,4.2,8,False
+2023-07-07,East,Electronics,Smart Watch,190,299.99,56998.10,26500,30498.10,33,4.8,3,True
+2023-07-14,West,Clothing,Summer Dress,165,39.99,6598.35,2300,4298.35,27,4.3,18,False
+2023-07-20,North,Electronics,4K Monitor,50,449.99,22499.50,14600,7899.50,38,4.7,5,True
+2023-07-26,South,Home & Garden,Smart Thermostat,90,199.99,17999.10,10000,7999.10,43,4.7,5,True
+2023-08-02,East,Food & Beverage,Premium Coffee Set,295,32.99,9732.05,3800,5932.05,36,4.3,10,False
+2023-08-08,West,Electronics,Gaming Console,102,499.99,50999.00,34500,16499.00,24,4.9,0,True
+2023-08-14,North,Clothing,Formal Suit,85,189.99,16149.15,8700,7449.15,41,4.5,5,False
+2023-08-20,South,Electronics,Laptop Pro X,68,1299.99,88399.32,56000,32399.32,35,4.8,3,True
+2023-08-26,East,Home & Garden,Robot Vacuum,88,349.99,30799.12,17000,13799.12,48,4.6,8,True
+2023-09-02,West,Food & Beverage,Protein Powder Box,275,44.99,12372.25,5600,6772.25,32,4.0,5,False
+2023-09-08,North,Electronics,Wireless Earbuds,255,49.99,12747.45,4300,8447.45,25,4.5,0,True
+2023-09-14,South,Clothing,Athletic Wear Set,220,65.99,14517.80,5800,8717.80,29,4.2,8,False
+2023-09-20,East,Electronics,Smart Watch,205,299.99,61497.95,28500,32997.95,34,4.8,3,True
+2023-09-26,West,Home & Garden,Air Purifier,78,279.99,21839.22,12200,9639.22,52,4.6,5,True
+2023-10-03,North,Food & Beverage,Organic Tea Set,235,24.99,5872.65,2100,3772.65,40,4.2,8,False
+2023-10-09,South,Electronics,4K Monitor,55,449.99,24749.45,16000,8749.45,36,4.6,5,True
+2023-10-15,East,Clothing,Winter Jacket,105,89.99,9448.95,3900,5548.95,30,4.4,12,False
+2023-10-21,West,Electronics,Gaming Console,110,499.99,54998.90,37000,17998.90,23,4.9,0,True
+2023-10-27,North,Home & Garden,Smart Thermostat,95,199.99,18999.05,10500,8499.05,44,4.7,5,True
+2023-11-03,South,Food & Beverage,Premium Coffee Set,320,32.99,10556.80,4200,6356.80,37,4.3,10,False
+2023-11-09,East,Electronics,Laptop Pro X,75,1299.99,97499.25,61000,36499.25,35,4.8,3,True
+2023-11-15,West,Clothing,Formal Suit,92,189.99,17479.08,9500,7979.08,42,4.4,5,False
+2023-11-21,North,Electronics,Wireless Earbuds,270,49.99,13497.30,4600,8897.30,26,4.5,0,True
+2023-11-27,South,Home & Garden,Robot Vacuum,95,349.99,33249.05,18500,14749.05,49,4.6,5,True
+2023-12-04,East,Food & Beverage,Protein Powder Box,290,44.99,13047.10,5900,7147.10,33,4.1,5,False
+2023-12-10,West,Electronics,Smart Watch,220,299.99,65997.80,30500,35497.80,34,4.8,3,True
+2023-12-16,North,Clothing,Summer Dress,180,39.99,7198.20,2500,4698.20,28,4.3,15,False
+2023-12-22,South,Electronics,4K Monitor,62,449.99,27899.38,18000,9899.38,37,4.7,5,True
+2023-12-28,East,Home & Garden,Air Purifier,85,279.99,23799.15,13300,10499.15,53,4.6,5,True
+2023-12-31,West,Food & Beverage,Organic Tea Set,250,24.99,6247.50,2300,3947.50,41,4.2,8,False
